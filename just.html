@@ -1,0 +1,461 @@
+
+<!--     
+// const dropdown = document.querySelector(".dropdown");
+// const menu = document.querySelector("#overviewMenu");
+// const arrow = document.querySelector(".arrow");
+
+// dropdown.addEventListener("click", function (e) {
+//   e.preventDefault();
+//   menu.classList.toggle("show");
+//   arrow.classList.toggle("rotate");
+// }); -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="keywords" content="crypto investment platform, stock market investing, real estate investment USA, global investment marketplace, fintech portfolio management, crypto ROI plans, stock trading analytics, housing price index tracking, premium investment dashboard, worldwide wealth management platform">
+<meta name="description" content="A premium global investment platform built for serious investors. Monitor crypto, stocks, and U.S. real estate markets in real time, calculate ROI with precision, and grow your portfolio using institutional-grade tools and secure infrastructure. Invest smarter. Scale globally.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="icon" type="image/x-icon" href="img/WEBLOGO.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">Wise<span>Invest</span></div>
+        <nav>
+            <a class="active">Overview</a>
+            <a>Portfolio</a>
+            <a>Transactions</a>
+            <a>Deposit</a>
+            <a>Withdraw</a>
+            <a>Settings</a>
+        </nav>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+
+
+        <!-- Top Hero -->
+        <section class="hero">
+            <div>
+                <p class="label">Portfolio Value</p>
+                <h1>$<span id="portfolioValue">0</span></h1>
+            </div>
+            <div class="change positive">
+                +2.45%
+            </div>
+        </section>
+
+        <!-- Asset Breakdown -->
+        <section class="assets">
+
+            <div class="asset-card">
+                <h3>Real Estate</h3>
+                <p>Invested: $10,000</p>
+                <p>Current: $11,200</p>
+                <p class="roi positive">ROI 12%</p>
+                <div class="progress"><div style="width: 70%"></div></div>
+            </div>
+
+            <div class="asset-card">
+                <h3>Stocks</h3>
+                <p>Invested: $8,000</p>
+                <p>Current: $8,720</p>
+                <p class="roi positive">ROI 9%</p>
+                <div class="progress"><div style="width: 55%"></div></div>
+            </div>
+
+            <div class="asset-card">
+                <h3>Crypto</h3>
+                <p>Invested: $7,000</p>
+                <p>Current: $8,260</p>
+                <p class="roi positive">ROI 18%</p>
+                <div class="progress"><div style="width: 80%"></div></div>
+            </div>
+
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="actions">
+            <button>Deposit</button>
+            <button>Withdraw</button>
+            <button>Invest</button>
+        </section>
+
+        <!-- Transactions -->
+        <section class="transactions">
+            <h2>Recent Transactions</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Type</th>
+                        <th>Asset</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>26 Feb 2026</td>
+                        <td>Deposit</td>
+                        <td>-</td>
+                        <td>$5,000</td>
+                        <td class="status success">Completed</td>
+                    </tr>
+                    <tr>
+                        <td>20 Feb 2026</td>
+                        <td>Investment</td>
+                        <td>Crypto</td>
+                        <td>$2,000</td>
+                        <td class="status active">Active</td>
+                    </tr>
+                    <tr>
+                        <td>15 Feb 2026</td>
+                        <td>Withdraw</td>
+                        <td>-</td>
+                        <td>$1,000</td>
+                        <td class="status pending">Pending</td>
+                    </tr>
+                </tbody>
+            </table>
+                </section>
+                <!-- Notifications -->
+        <section class="notifications">
+            <h2>Notifications</h2>
+
+            <div class="notification-card">
+                <p class="notif-title">Crypto Investment Update</p>
+                <p class="notif-text">Your BTC portfolio increased by 4.2% today.</p>
+                <span class="notif-time">2 hours ago</span>
+            </div>
+
+            <div class="notification-card">
+                <p class="notif-title">Deposit Confirmed</p>
+                <p class="notif-text">$5,000 deposit has been successfully processed.</p>
+                <span class="notif-time">Yesterday</span>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0b1120;
+    color: #e2e8f0;
+}
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    background: #0f172a;
+    border-right: 1px solid rgba(255,255,255,0.05);
+    padding: 40px 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.logo span {
+    background: linear-gradient(90deg, #3b82f6, #22c55e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 12px 0;
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 15px;
+    position: relative;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+    color: white;
+}
+
+.sidebar nav a.active::before {
+    content: "";
+    position: absolute;
+    left: -20px;
+    top: 0;
+    height: 100%;
+    width: 3px;
+    background: linear-gradient(#3b82f6, #22c55e);
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 50px;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.label {
+    color: #94a3b8;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 600;
+}
+
+.change {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.positive {
+    color: #22c55e;
+}
+
+/* Assets */
+.assets {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.asset-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 25px;
+}
+
+.asset-card h3 {
+    margin-bottom: 15px;
+}
+
+.asset-card p {
+    margin-bottom: 6px;
+    color: #cbd5e1;
+}
+
+.roi {
+    font-weight: 600;
+}
+
+.progress {
+    margin-top: 15px;
+    height: 4px;
+    background: rgba(255,255,255,0.05);
+}
+
+.progress div {
+    height: 100%;
+    background: linear-gradient(90deg, #3b82f6, #22c55e);
+}
+
+/* Actions */
+.actions {
+    margin-bottom: 50px;
+}
+
+.actions button {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.1);
+    color: white;
+    padding: 10px 25px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.actions button:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 0 10px rgba(59,130,246,0.4);
+}
+
+/* Transactions */
+.transactions h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px 10px;
+    text-align: left;
+}
+
+th {
+    color: #94a3b8;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+tbody tr {
+    border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+
+.status.success {
+    color: #22c55e;
+}
+
+.status.pending {
+    color: #facc15;
+}
+
+.status.active {
+    color: #3b82f6;
+}
+
+/* Notifications */
+.notifications {
+    margin-top: 60px;
+}
+
+.notifications h2 {
+    margin-bottom: 20px;
+}
+
+.notification-card {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 20px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.notification-card:hover {
+    border-color: rgba(59,130,246,0.4);
+}
+
+.notif-title {
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.notif-text {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.notif-time {
+    font-size: 12px;
+    color: #64748b;
+}
+</style>
+
+
+<script>
+
+
+
+
+
+
+// const dropdown = document.querySelector(".drop");
+// const menu = document.querySelector(".dropdown-menu");
+// const arrow = document.querySelector(".arrow");
+
+// dropdown.addEventListener("click", function (e) {
+//   e.preventDefault();
+//   menu.classList.toggle("show");
+//   arrow.classList.toggle("rotate");
+// });
+
+
+
+
+
+
+
+
+
+
+function animateValue(id, start, end, duration) {
+    let range = end - start;
+    let current = start;
+    let increment = end > start ? 1 : -1;
+    let stepTime = Math.abs(Math.floor(duration / range));
+    let obj = document.getElementById(id);
+
+    let timer = setInterval(function () {
+        current += increment;
+        obj.innerHTML = current.toLocaleString();
+        if (current == end) {
+            clearInterval(timer);
+        }
+    }, stepTime);
+}
+
+animateValue("portfolioValue", 0, 25430, 1500);
+
+
+
+
+</script>
+
+
+
+

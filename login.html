@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="keywords" content="crypto investment platform, stock market investing, real estate investment USA, global investment marketplace, fintech portfolio management, crypto ROI plans, stock trading analytics, housing price index tracking, premium investment dashboard, worldwide wealth management platform">
+<meta name="description" content="A premium global investment platform built for serious investors. Monitor crypto, stocks, and U.S. real estate markets in real time, calculate ROI with precision, and grow your portfolio using institutional-grade tools and secure infrastructure. Invest smarter. Scale globally.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | WISEINVEST</title>
+<link rel="icon" type="image/x-icon" href="img/WEBLOGO.png">
+<link  href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{
+    margin:0;
+    font-family:Inter,sans-serif;
+    background:linear-gradient(135deg,#0b1220,#111827);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.auth-card{
+    background:#0f172a;
+    padding:40px;
+    border-radius:16px;
+    width:400px;
+    border:1px solid #1f2937;
+    box-shadow:0 0 40px rgba(0,255,153,0.08);
+}
+
+.auth-card h2{
+    background: linear-gradient(90deg,#00ff99,#6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.auth-card input{
+    width:94%;
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:1px solid #1f2937;
+    background:#111827;
+    color:white;
+}
+
+.auth-card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    color: white;
+    background: linear-gradient(90deg,#00ff995d,#6365f13f);
+    font-weight:600;
+    cursor:pointer;
+}
+
+.auth-footer{
+    text-align:center;
+    margin-top:15px;
+    font-size:14px;
+}
+
+.auth-footer a{
+    color:#00ff99;
+    text-decoration:none;
+
+}
+
+.password-field {
+    position: relative;
+}
+
+.toggle-pass {
+    position: absolute;
+    right: 12px;
+    top: 35%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.toggle-pass:hover {
+    opacity: 1;
+}
+
+
+.error-message {
+    color: #ff4d4d;
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+
+.error-message.show {
+    opacity: 1;
+    transform: translateY(0);
+    animation: shake 0.4s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="auth-card">
+    <h2>Login</h2>
+    <form id="loginForm">
+        <input type="email" placeholder="E-mail" id="email" required>
+        <div class="password-field">
+                <input type="password" placeholder="Password" id="password" required>
+                <span id="togglePassword" class="toggle-pass">👁</span>
+        </div>
+        <button type="submit">Login</button>
+        
+        <div id="errorMessage" class="error-message"></div>
+
+    </form>
+    <div class="auth-footer">
+        Don't have an account?
+        <a href="signup.html">Register</a>
+    </div>
+</div>
+
+<script>
+//     loginForm.addEventListener("submit", (e) => {
+//     e.preventDefault();
+//     if (loginForm.checkValidity()) {
+//         window.location.href = "dashboard.html";
+//     }
+// });
+
+    const passwordInput = document.getElementById("password");
+    const togglePassword = document.getElementById("togglePassword");
+
+    togglePassword.addEventListener("click", () => {
+        const type = passwordInput.getAttribute("type") === "password" ? "text" : "password";
+        passwordInput.setAttribute("type", type);
+});
+
+
+
+const loginForm = document.getElementById("loginForm");
+
+loginForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    if (!loginForm.checkValidity()) {
+        loginForm.reportValidity();
+        return;
+    }
+
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+
+    // Fake login check
+    if (email === "admin@test.com" && password === "123456Aa@") {
+
+        localStorage.setItem("isLoggedIn", "true");
+        window.location.href = "dashboard.html";
+
+    } else {
+        showError("Invalid email or password");
+    }
+});
+
+
+function showError(message) {
+    const errorDiv = document.getElementById("errorMessage");
+    errorDiv.textContent = message;
+    errorDiv.classList.add("show");
+
+    setTimeout(() => {
+        errorDiv.classList.remove("show");
+    }, 3000);
+}
+
+</script>
+
+</body>
+</html>

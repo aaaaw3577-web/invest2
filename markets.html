@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="keywords" content="crypto markets, stock market tracking, real estate indices, global investment platform, fintech market intelligence, cryptocurrency analytics, stock trading dashboard, housing price index tracking">
+  <meta name="description" content="WISEINVEST provides real-time global market intelligence for crypto, stocks, and U.S. real estate. Track live asset performance and make informed investment decisions with our premium platform.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Markets | WISEINVEST</title>
+    <!-- ================= GOOGLE FONT ================= -->
+     <link rel="icon" type="image/x-icon" href="img/WEBLOGO.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ================= MAIN CSS ================= -->
+    <link rel="stylesheet" href="css/market.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="https://s3.tradingview.com/tv.js"></script>
+
+</head>
+<!-- class="wise" -->
+       <section id="dropmenu"> 
+
+            <div id="dropmenu_art">
+                <h2>WISEINVEST</h2>
+              <span id="exitIcon">X</span>
+            </div><br>
+        
+       
+        <ul id="dropm_nav">
+                <li><a class="lin" href="index.html">Home</a></li>
+                <li><a class="lin" href="invest.html">Invest</a></li>
+                <li><a class="lin" href="markets.html">Markets</a></li>
+                <li><a class="lin" href="about.html">About</a></li>
+                <li><a class="lin" href="contact.html">Contact</a></li><br><br><br>
+                <!-- CTA Button -->
+                
+        </ul>
+
+                <div class="nav-bt">
+                    <a href="login.html" class="bt-primary">Sign In</a>
+                </div>
+    </section>
+
+
+<body>
+            <canvas id="particles-invest"></canvas>
+
+    <!-- ================= MAIN WRAPPER START ================= -->
+    <!-- <main id="main-wrapper"> -->
+
+        <!-- ================= NAVBAR START ================= -->
+<!-- ================= NAVBAR START ================= -->
+<header class="navbar">
+    <div class="container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <h2>WISEINVEST</h2>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links" id="nav-links">
+            <ul>
+                <li><a class="link" href="index.html">Home</a></li>
+                <li><a class="link" href="invest.html">Invest</a></li>
+                <li><a class="link" href="markets.html">Markets</a></li>
+                <li><a class="link" href="about.html">About</a></li>
+                <li><a class="link" href="contact.html">Contact</a></li>
+                <!-- CTA Button -->
+            <div class="nav-btn">
+                    <a href="login.html" class="btn-primary">Sign In</a>
+                </div>
+            </ul>  
+        </nav>
+           
+
+         
+         <!-- ===== Hamburger Menu (Mobile) ===== -->
+          <div id="hamburger" class="close">
+                <img src="IMG/menu-burger.png" alt="hamburger">
+            </div>
+
+    </div>
+</header>
+<!-- ================= NAVBAR END ================= -->
+
+<!-- ===================================================== -->
+<!--                     HERO SECTION                     -->
+<!-- ===================================================== -->
+
+  <section class="hero">
+    <h1>Global Market Intelligence</h1>
+    <p>Track live asset performance across crypto, equities, and real estate.</p>
+  </section>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="loadChart('BINANCE:BTCUSDT', this)">Crypto</button>
+    <button class="tab-btn" onclick="loadChart('NASDAQ:AAPL', this)">Stocks</button>
+    <button class="tab-btn" onclick="loadChart('FRED:CSUSHPINSA', this)">Real Estate</button>
+  </div>
+
+  <div class="chart-container">
+    <div id="tradingview_chart"></div>
+  </div>
+
+  <div class="plan">
+      <button onclick="location.href='invest.html'" class="plan-btn ">
+          View Investment Plan
+      </button>
+      
+      <button class="plan-btn ">
+          Invest Now
+      </button>
+  </div><br><br><br><br>
+
+
+
+  <!-- ================= FOOTER START ================= -->
+<footer class="footer-section">
+  <div class="footer-container">
+
+    <!-- Company Info -->
+    <div class="footer-column">
+      <h3 class="footer-logo">WiseInvest</h3>
+      <p class="footer-about">
+        A global investment platform specializing in crypto, real estate,
+        and wealth management solutions.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="invest.html">Investments</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-column">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Crypto Investment</a></li>
+        <li><a href="#">Real Estate</a></li>
+        <li><a href="#">Portfolio Management</a></li>
+        <li><a href="#">Financial Advisory</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li>Email: support@wiseinvest.com</li>
+        <li>Phone: +1 (555) 123-4567</li>
+        <li>Location: New York, USA</li>
+      </ul>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>© 2026; WiseInvest. All Rights Reserved.</p>
+  </div>
+</footer>
+<!-- ================= FOOTER END ================= -->
+
+</body>
+<script src="js/market.js"></script>
+</html>

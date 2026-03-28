@@ -1,0 +1,293 @@
+<!-- ================= INDEX.HTML START ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ================= META TAGS ================= -->
+    <meta charset="UTF-8">
+    <meta name="keywords" content="crypto investment platform, stock market investing, real estate investment USA, global investment marketplace, fintech portfolio management, crypto ROI plans, stock trading analytics, housing price index tracking, premium investment dashboard, worldwide wealth management platform">
+    <meta name="description" content="WISEINVEST is a next-generation fintech platform built to deliver powerful, real-time investment intelligence. Our infrastructure integrates cryptocurrency markets, global stock exchanges, and U.S. real estate indices into a unified system. Built with security-first architecture and advanced analytics, we empower investors to operate with clarity, confidence, and precision.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invest | WISEINVEST</title>
+    <link rel="icon" type="image/x-icon" href="img/WEBLOGO.png">
+
+    <!-- ================= GOOGLE FONT ================= -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ================= MAIN CSS ================= -->
+    <link rel="stylesheet" href="css/invest.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+ <!-- class="wise" -->
+       <section id="dropmenu"> 
+
+            <div id="dropmenu_art">
+                <h2>WISEINVEST</h2>
+              <span id="exitIcon">X</span>
+            </div><br>
+        
+       
+        <ul id="dropm_nav">
+                <li><a class="lin" href="index.html">Home</a></li>
+                <li><a class="lin" href="invest.html">Invest</a></li>
+                <li><a class="lin" href="markets.html">Markets</a></li>
+                <li><a class="lin" href="about.html">About</a></li>
+                <li><a class="lin" href="contact.html">Contact</a></li><br><br><br>
+                <!-- CTA Button -->
+                
+        </ul>
+
+                <div class="nav-bt">
+                    <a href="#" class="bt-primary">Sign In</a>
+                </div>
+    </section>
+
+
+
+
+
+
+<body>
+            <canvas id="particles-invest"></canvas>
+
+    <!-- ================= MAIN WRAPPER START ================= -->
+    <!-- <main id="main-wrapper"> -->
+
+        <!-- ================= NAVBAR START ================= -->
+<!-- ================= NAVBAR START ================= -->
+<header class="navbar">
+    <div class="container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <h2>WISEINVEST</h2>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links" id="nav-links">
+            <ul>
+                <li><a class="link" href="index.html">Home</a></li>
+                <li><a class="link" href="invest.html">Invest</a></li>
+                <li><a class="link" href="markets.html">Markets</a></li>
+                <li><a class="link" href="about.html">About</a></li>
+                <li><a class="link" href="contact.html">Contact</a></li>
+                <!-- CTA Button -->
+            <div class="nav-btn">
+                    <a href="login.html" class="btn-primary">Sign In</a>
+                </div>
+            </ul>  
+        </nav>
+           
+
+         
+         <!-- ===== Hamburger Menu (Mobile) ===== -->
+          <div id="hamburger" class="close">
+                <img src="IMG/menu-burger.png" alt="hamburger">
+            </div>
+
+    </div>
+</header>
+<!-- ================= NAVBAR END ================= -->
+
+<!-- ===================================================== -->
+<!--                     HERO SECTION                     -->
+<!-- ===================================================== -->
+
+<section class="invest-hero">
+
+    <div class="hero-content">
+
+        <h1>Allocate Capital Across Global Markets</h1>
+
+        <p>
+            Select an asset class to structure your investment strategy.
+            Each category is actively managed with institutional-grade oversight.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================================== -->
+<!--                 ASSET SELECTION GRID                 -->
+<!-- ===================================================== -->
+
+<section class="asset-section">
+
+    <div class="asset-grid">
+
+        <!-- ================= CRYPTO ================= -->
+        <div class="asset-card" data-asset="crypto">
+
+            <div class="asset-header">
+                <h2>Digital Assets</h2>
+                <span class="asset-number">01</span>
+            </div>
+
+            <p>
+                High-growth cryptocurrency portfolios designed
+                for aggressive capital expansion and volatility leverage.
+            </p>
+
+            <div class="asset-action">
+                Explore Strategy →
+            </div>
+
+        </div>
+
+
+        <!-- ================= REAL ESTATE ================= -->
+        <div class="asset-card" data-asset="realestate">
+
+            <div class="asset-header">
+                <h2>Real Estate</h2>
+                <span class="asset-number">02</span>
+            </div>
+
+            <p>
+                Income-generating property investments focused
+                on asset-backed stability and long-term appreciation.
+            </p>
+
+            <div class="asset-action">
+                Explore Strategy →
+            </div>
+
+        </div>
+
+
+        <!-- ================= EQUITIES ================= -->
+        <div class="asset-card" data-asset="stocks">
+            <div class="asset-header">
+                <h2>Stocks</h2>
+                <span class="asset-number">03</span>
+            </div>
+
+            <p>
+                Diversified domestic and international stock
+                portfolios powered by data-driven allocation models.
+            </p>
+
+            <div class="asset-action">
+                Explore Strategy →
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================PLAN SECTIOM ==================== -->
+
+<section class="plans-section" id="plansSection">
+
+    <div class="plans-wrapper">
+        <h2 id="plansTitle">Investment Plans</h2>
+        <div id="plansContainer"></div>
+    </div>
+
+</section>
+
+<!-- ==================CACULATO MOOMDD=============== -->
+
+<div class="calculator-overlay" id="calculatorOverlay">
+    <div class="calculator-modal">
+
+        <div class="calculator-header">
+            <h3>Investment Calculator</h3>
+            <span class="close-btn" onclick="closeCalculator()">×</span>
+        </div>
+
+        <div class="calculator-body">
+            <input type="number" id="investmentAmount" placeholder="Enter investment amount">
+                <div class="compound-wrapper">
+                    <span>Compound Interest</span>
+                    <label class="switch">
+                        <input type="checkbox" id="compoundToggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            <button class="calculate-btn" onclick="calculateProfit()">
+                Calculate Profit
+            </button>
+
+            <div class="result-box">
+                <p id="profitResult"></p>
+                <p id="lockInfo"></p>
+            </div>
+        </div>
+
+    </div>
+</div> <br><br><br><br>
+
+
+
+<!-- ================= FOOTER START ================= -->
+<footer class="footer-section">
+  <div class="footer-container">
+
+    <!-- Company Info -->
+    <div class="footer-column">
+      <h3 class="footer-logo">WiseInvest</h3>
+      <p class="footer-about">
+        A global investment platform specializing in crypto, real estate,
+        and wealth management solutions.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="invest.html">Investments</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-column">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Crypto Investment</a></li>
+        <li><a href="#">Real Estate</a></li>
+        <li><a href="#">Portfolio Management</a></li>
+        <li><a href="#">Financial Advisory</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column">
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li>Email: support@wiseinvest.com</li>
+        <li>Phone: +1 (555) 123-4567</li>
+        <li>Location: New York, USA</li>
+      </ul>
+
+      <div class="footer-socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-telegram"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>© 2026; WiseInvest. All Rights Reserved.</p>
+  </div>
+</footer>
+<!-- ================= FOOTER END ================= -->
+
+    <!-- ================= MAIN JS ================= -->
+    <script src="js/invest.js"></script>
+</body>
+</html>
+<!-- ================= INDEX.HTML END ================= -->
